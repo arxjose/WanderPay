@@ -1,0 +1,8 @@
+{"timestamp":"00:00:00.487","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.924","source":"Server","level":"ERROR","message":"(node:51723) ExperimentalWarning: localStorage is not available because --localstorage-file was not provided.\n(Use `node --trace-warnings ...` to show where the warning was created)"}
+{"timestamp":"00:00:31.215","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:31.245","source":"Browser","level":"WARN","message":"Phantom was registered as a Standard Wallet. The Wallet Adapter for Phantom can be removed from your app."}
+{"timestamp":"00:00:31.278","source":"Server","level":"WARN","message":"[browser] \"Phantom was registered as a Standard Wallet. The Wallet Adapter for Phantom can be removed from your app.\" \"(<anonymous>)\""}
+{"timestamp":"00:00:31.279","source":"Browser","level":"WARN","message":"Phantom was registered as a Standard Wallet. The Wallet Adapter for Phantom can be removed from your app."}
+{"timestamp":"00:01:26.034","source":"Server","level":"LOG","message":"✓ Compiled in 29ms"}
+{"timestamp":"00:01:46.313","source":"Server","level":"LOG","message":"✓ Compiled in 15ms"}

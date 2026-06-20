@@ -1,0 +1,12 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/execute/route.js")
+R.c("server/chunks/app_api_execute_route_ts_17dwva4._.js")
+R.c("server/chunks/node_modules_next_1g8ot50._.js")
+R.c("server/chunks/node_modules_@noble_curves_esm_0fs80-q._.js")
+R.c("server/chunks/node_modules_tr46_1p_h15a._.js")
+R.c("server/chunks/node_modules_ws_1suwvdz._.js")
+R.c("server/chunks/node_modules_@solana_web3_js_lib_index_esm_0n8_4l3.js")
+R.c("server/chunks/node_modules_0l5h3bx._.js")
+R.c("server/chunks/[root-of-the-server]__20p6zgg._.js")
+R.c("server/chunks/_next-internal_server_app_api_execute_route_actions_1qqjh07.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/execute/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/execute/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

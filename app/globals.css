@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070b14;
+  --foreground: #e9eef7;
+  --brand: #2dd4bf; /* teal */
+  --brand-2: #818cf8; /* violet */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html,
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  background-image:
+    radial-gradient(60rem 60rem at 85% -10%, rgba(45, 212, 191, 0.12), transparent 60%),
+    radial-gradient(50rem 50rem at -10% 10%, rgba(129, 140, 248, 0.12), transparent 55%);
+  background-attachment: fixed;
+}
+
+/* Reusable surface for cards. */
+.card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1rem;
+  backdrop-filter: blur(8px);
+}
+
+.mono {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Pulse used to highlight a freshly-fired payment. */
+@keyframes flashIn {
+  0% {
+    background-color: rgba(45, 212, 191, 0.18);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+.flash {
+  animation: flashIn 1.6s ease-out;
+}
+
+/* ----- Landing-page animations ----- */
+
+@keyframes drift {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-8px) rotate(0.4deg); }
+}
+.drift   { animation: drift 6s ease-in-out infinite; }
+.drift-2 { animation: drift 7s ease-in-out infinite -2s; }
+.drift-3 { animation: drift 8s ease-in-out infinite -4s; }
+
+@keyframes risein {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.risein   { animation: risein 0.8s ease-out both; }
+.risein-1 { animation: risein 0.8s ease-out 0.05s both; }
+.risein-2 { animation: risein 0.8s ease-out 0.15s both; }
+.risein-3 { animation: risein 0.8s ease-out 0.25s both; }
+.risein-4 { animation: risein 0.8s ease-out 0.35s both; }
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0.5); }
+  50%      { box-shadow: 0 0 0 14px rgba(45, 212, 191, 0); }
+}
+.pulse-glow { animation: pulse-glow 2.4s ease-in-out infinite; }
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.marquee-track { animation: marquee 28s linear infinite; }
+
+@keyframes shimmer {
+  0%   { background-position: -120% 0; }
+  100% { background-position: 220% 0; }
+}
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(45, 212, 191, 0) 0%,
+    rgba(45, 212, 191, 0.4) 50%,
+    rgba(129, 140, 248, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 40s linear infinite; }
+
+/* Premium gradient text helper, used in the hero headline. */
+.gradient-text {
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Wallet-adapter button restyle to match the brand. */
+.wallet-adapter-button-trigger {
+  background: linear-gradient(135deg, var(--brand), var(--brand-2)) !important;
+  color: #07111a !important;
+  font-weight: 600 !important;
+  border-radius: 0.75rem !important;
+  height: 2.75rem !important;
+}

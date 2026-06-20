@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "functions": {
+    "/api/execute": {},
+    "/api/fund-demo": {},
+    "/api/status": {}
+  }
+}
